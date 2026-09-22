@@ -1,0 +1,7 @@
+{
+  "k": 5,
+  "testUsers": 1,
+  "precisionAtK": 0,
+  "recallAtK": 0,
+  "hitRateAtK": 0
+}
